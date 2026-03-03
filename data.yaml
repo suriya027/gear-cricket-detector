@@ -1,0 +1,8 @@
+train: C:/Users/SURIYA/Downloads/gear/images/Train
+val: C:/Users/SURIYA/Downloads/gear/images/Val   # ← Must be a separate folder!
+
+nc: 3
+names:
+  0: helmet
+  1: pads
+  2: gloves

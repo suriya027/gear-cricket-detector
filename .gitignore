@@ -1,0 +1,25 @@
+# Model weights
+*.pt
+*.pth
+
+# Training outputs
+runs/
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset (optional - uncomment if you don't want to push images/labels)
+# images/
+# labels/
+# cricket_dataset/
+
+# OS files
+.DS_Store
+Thumbs.db
